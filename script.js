@@ -1,5 +1,5 @@
 
-// Current year in footer
+// Display current year
 document.getElementById("year").textContent = new Date().getFullYear();
 
 // Mobile navigation
@@ -11,6 +11,7 @@ menuToggle.addEventListener("click", () => {
   menuToggle.setAttribute("aria-expanded", isOpen);
 });
 
+// Close mobile menu after clicking a navigation link
 document.querySelectorAll(".site-nav a").forEach(link => {
   link.addEventListener("click", () => {
     siteNav.classList.remove("open");
@@ -18,7 +19,7 @@ document.querySelectorAll(".site-nav a").forEach(link => {
   });
 });
 
-// Project details
+// Project information
 const projectDetails = {
   academic: {
     title: "Student Academic Performance Assistant System",
@@ -42,12 +43,14 @@ const projectDetails = {
   }
 };
 
+// Project popup elements
 const projectDialog = document.getElementById("project-dialog");
 const dialogTitle = document.getElementById("dialog-title");
 const dialogDescription = document.getElementById("dialog-description");
 const dialogMeta = document.getElementById("dialog-meta");
 const dialogClose = document.querySelector(".dialog-close");
 
+// Open project popup
 document.querySelectorAll(".project-card").forEach(card => {
   card.addEventListener("click", () => {
     const project = projectDetails[card.dataset.project];
@@ -69,12 +72,12 @@ document.querySelectorAll(".project-card").forEach(card => {
   });
 });
 
-// Close project popup
+// Close popup button
 dialogClose.addEventListener("click", () => {
   projectDialog.close();
 });
 
-// Close popup when clicking outside the dialog
+// Close popup when clicking outside
 projectDialog.addEventListener("click", event => {
   if (event.target === projectDialog) {
     projectDialog.close();
