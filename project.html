@@ -134,10 +134,6 @@
       margin: 22px 0;
     }
 
-    .pdf-buttons .button {
-      cursor: pointer;
-    }
-
     .pdf-viewer {
       display: block;
       width: 100%;
@@ -168,6 +164,10 @@
 
       .pdf-viewer {
         height: 550px;
+      }
+
+      .project-detail-row {
+        grid-template-columns: 110px 1fr;
       }
     }
   </style>
@@ -209,57 +209,59 @@
 
       <h1 id="detail-title">Project Details</h1>
 
-      <p class="project-detail-description" id="detail-description"></p>
+      <p
+        class="project-detail-description"
+        id="detail-description">
+      </p>
 
-      <div class="project-detail-info" id="detail-info"></div>
+      <div
+        class="project-detail-info"
+        id="detail-info">
+      </div>
 
     </section>
 
   </main>
 
-  <!-- PRIME VIDEO PDF: ONLY SHOWN FOR PRIME VIDEO -->
+  <!-- PRIME VIDEO PDF SECTION -->
   <section class="primevideo-pdf" id="primevideo-pdf">
 
-    <div>
-      <div class="project-detail-category">
-        PROJECT DOCUMENTATION
-      </div>
+    <div class="project-detail-category">
+      PROJECT DOCUMENTATION
+    </div>
 
-      <h2>Case Study Presentation</h2>
+    <h2>Case Study Presentation</h2>
 
-      <p>
-        Read the complete Prime Video case study presentation below.
-      </p>
+    <p>
+      Read the complete Prime Video case study presentation below.
+    </p>
 
-      <div class="pdf-buttons">
+    <div class="pdf-buttons">
 
-        <a
-          href="Prime%20Video.pdf"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="button button-light"
-          style="background:var(--navy);color:white;"
-        >
-          Open Full PDF ↗
-        </a>
+      <a
+        href="Prime%20Video.pdf"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="button button-light"
+        style="background:var(--navy);color:white;">
+        Open Full PDF ↗
+      </a>
 
-        <a
-          href="Prime%20Video.pdf"
-          download
-          class="button button-light"
-          style="border:1px solid var(--line);"
-        >
-          Download PDF ↓
-        </a>
+      <a
+        href="Prime%20Video.pdf"
+        download
+        class="button button-light"
+        style="border:1px solid var(--line);">
+        Download PDF ↓
+      </a>
 
-      </div>
     </div>
 
     <iframe
       class="pdf-viewer"
       src="Prime%20Video.pdf"
-      title="Prime Video Case Study PDF"
-    ></iframe>
+      title="Prime Video Case Study PDF">
+    </iframe>
 
   </section>
 
@@ -271,31 +273,41 @@
 
   <!-- PROJECT INFORMATION -->
   <script>
+
     const projects = {
 
-     creative: {
-  category: 'INDUSTRIAL TALK',
-  title: 'Creative Thinking',
-  image: 'industry-talk.webp',
+      /* PROJECT 1: CREATIVE THINKING */
 
-  description:
-    'An industry talk at UTM Skudai that explored critical, creative and higher-order thinking skills (HOTS). The session highlighted how these skills support problem-solving and decision-making in Computer Science and Data Engineering.',
+      creative: {
+        category: 'INDUSTRIAL TALK',
 
-  details: [
-    ['DATE', '3 November 2026'],
-    ['TIME', '10.00 AM – 6.00 PM'],
-    ['VENUE', 'N28 Faculty of Computing, UTM Skudai'],
-    ['SPEAKER', 'Dr. Zahari Othman']
-  ]
-},
+        title: 'Creative Thinking',
+
+        image: 'industry-talk.webp',
+
+        description:
+          'An industry talk at UTM Skudai that explored critical, creative and higher-order thinking skills (HOTS). The session highlighted how these skills support problem-solving and decision-making in Computer Science and Data Engineering.',
+
+        details: [
+          ['DATE', '3 November 2026'],
+          ['TIME', '10.00 AM – 6.00 PM'],
+          ['VENUE', 'N28 Faculty of Computing, UTM Skudai'],
+          ['SPEAKER', 'Dr. Zahari Othman']
+        ]
+      },
+
+
+      /* PROJECT 2: ORTECH */
 
       ortech: {
         category: 'INDUSTRY VISIT',
+
         title: 'Industry Visit – ORTECH',
+
         image: 'industry-talk-ortech.webp',
 
         description:
-          'This page records the ORTECH industry visit. It presents the visit and the learning insights gained from the experience.',
+          'An industry visit to ORTECH that provided an opportunity to gain industry exposure and learn more about real-world business practices.',
 
         details: [
           ['CATEGORY', 'Industry Visit'],
@@ -303,13 +315,18 @@
         ]
       },
 
+
+      /* PROJECT 3: PRIME VIDEO */
+
       primevideo: {
         category: 'CASE STUDY',
+
         title: 'Prime Video: Back to a Monolith',
+
         image: 'prime-video.jpg',
 
         description:
-          'This case study explores how Prime Video moved from a distributed microservices architecture to a monolithic design. It examines the trade-offs between scalability, cost, simplicity, agility, reuse and interoperability, with a focus on orchestration.',
+          'A case study examining Prime Video’s transition from a distributed microservices architecture to a monolithic design, focusing on system design trade-offs and orchestration.',
 
         details: [
           ['CATEGORY', 'Case Study'],
@@ -322,8 +339,17 @@
 
     };
 
-    const id = new URLSearchParams(window.location.search).get('id');
+
+    /* GET PROJECT ID FROM URL */
+
+    const params = new URLSearchParams(window.location.search);
+
+    const id = params.get('id');
+
     const project = projects[id];
+
+
+    /* DISPLAY PROJECT INFORMATION */
 
     if (project) {
 
@@ -338,38 +364,64 @@
       document.getElementById('detail-description').textContent =
         project.description;
 
+
+      /* DISPLAY PROJECT IMAGE */
+
       const image = document.getElementById('detail-image');
 
       image.src = project.image;
+
       image.alt = project.title;
+
+
+      /* DISPLAY PROJECT DETAILS */
 
       const info = document.getElementById('detail-info');
 
       project.details.forEach(([label, value]) => {
 
         const row = document.createElement('div');
+
         row.className = 'project-detail-row';
 
+
         const labelElement = document.createElement('div');
+
         labelElement.className = 'project-detail-label';
+
         labelElement.textContent = label;
 
+
         const valueElement = document.createElement('div');
+
         valueElement.className = 'project-detail-value';
+
         valueElement.textContent = value;
 
-        row.append(labelElement, valueElement);
+
+        row.appendChild(labelElement);
+
+        row.appendChild(valueElement);
 
         info.appendChild(row);
 
       });
 
-      // Only display the PDF on the Prime Video page.
+
+      /* SHOW PDF ONLY FOR PRIME VIDEO */
+
       if (id === 'primevideo') {
+
         document.getElementById('primevideo-pdf').style.display = 'block';
+
       }
 
     } else {
+
+      document.title = 'Project Not Found | Teo Ke Xuan';
+
+      document.getElementById('detail-category').textContent =
+        'ERROR';
 
       document.getElementById('detail-title').textContent =
         'Project not found';
@@ -380,6 +432,7 @@
       document.getElementById('detail-image').hidden = true;
 
     }
+
   </script>
 
 </body>
