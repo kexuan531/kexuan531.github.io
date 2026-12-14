@@ -746,3 +746,89 @@ img {
     font-size: 27px;
   }
 }
+
+/* =====================================
+   ORIGINAL PORTFOLIO STYLE ADJUSTMENTS
+   ===================================== */
+
+/* 1. Original typography */
+body {
+    font-family: 'DM Sans', Arial, sans-serif;
+}
+
+.hero h1,
+.section-heading h2,
+.contact-inner h2,
+.about-lead,
+.timeline-content h3,
+.project-title,
+.project-dialog h2,
+.skill-group h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* 2. Straight profile photo */
+.photo-frame {
+    transform: none !important;
+    rotate: none !important;
+}
+
+.hero-photo {
+    transform: none !important;
+    rotate: none !important;
+    object-fit: cover;
+}
+
+/* 3. Navigation bar */
+.site-header {
+    background: #101d32;
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 38px;
+}
+
+.site-nav a {
+    color: #ffffff;
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.site-nav a:hover {
+    color: #c49a67;
+}
+
+.site-nav .nav-contact {
+    color: #ffffff;
+}
+
+/* 4. Original cream hero background */
+.hero {
+    background: #f2eee6;
+}
+
+/* 5. Keep profile image frame straight */
+.photo-frame {
+    border: 1px solid rgba(16, 29, 50, 0.18);
+    padding: 12px;
+}
+
+/* Mobile navigation */
+@media (max-width: 650px) {
+    .site-header {
+        justify-content: flex-end;
+    }
+
+    .site-nav {
+        gap: 0;
+    }
+}
