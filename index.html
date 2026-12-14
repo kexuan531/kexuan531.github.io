@@ -17,13 +17,11 @@
 
 <body>
   <header class="site-header" id="top">
-    <a class="brand" href="#home">KX<span>.</span></a>
-
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
       <span></span><span></span>
     </button>
 
-    <nav class="site-nav" id="site-nav">
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
       <a href="#about">About</a>
       <a href="#education">Education</a>
       <a href="#projects">Projects</a>
@@ -35,9 +33,6 @@
   <main>
     <!-- HERO -->
     <section class="hero" id="home">
-      <div class="hero-glow hero-glow-one"></div>
-      <div class="hero-glow hero-glow-two"></div>
-
       <div class="hero-content">
         <p class="eyebrow hero-eyebrow">COMPUTER SCIENCE · DATA ENGINEERING</p>
 
@@ -58,7 +53,7 @@
         <div class="photo-frame">
           <img src="profile.jpg" alt="Portrait of Teo Ke Xuan" class="hero-photo">
         </div>
-        <p class="photo-caption">● BASED IN MALAYSIA · UTM STUDENT</p>
+        <p class="photo-caption">BASED IN MALAYSIA · UTM STUDENT</p>
       </div>
 
       <a class="scroll-cue" href="#about">SCROLL TO EXPLORE ↓</a>
@@ -90,8 +85,6 @@
             showcase selected work and reflect on the skills I develop
             along the way.
           </p>
-
-          <a class="text-link" href="#education">View my background ↗</a>
         </div>
       </div>
     </section>
@@ -102,7 +95,7 @@
         <p class="eyebrow">02 — MY JOURNEY</p>
         <h2>Education<span>.</span></h2>
         <p class="section-intro">
-          The beginning of my academic journey in technology and data.
+          My academic journey and educational background.
         </p>
       </div>
 
@@ -130,6 +123,14 @@
               Developed foundational knowledge and learning skills
               in physical science.
             </p>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-date">SECONDARY SCHOOL</div>
+          <div class="timeline-content">
+            <h3>SMK Yong Peng</h3>
+            <p class="timeline-subtitle">Secondary Education</p>
           </div>
         </article>
       </div>
@@ -247,7 +248,8 @@
           <div>
             <h3>Core Skills</h3>
             <div class="skill-list">
-              <span>Problem Solving</span><span>Teamwork</span>
+              <span>Problem Solving</span>
+              <span>Teamwork</span>
               <span>Analytical Thinking</span>
             </div>
           </div>
@@ -272,12 +274,22 @@
 
         <div class="contact-actions">
           <a class="button button-light"
-             href="https://github.com/kexuan531"
-             target="_blank" rel="noopener noreferrer">
-            Visit my GitHub ↗
+             href="https://www.linkedin.com/in/teo-ke-xuan-b1098b442/"
+             target="_blank"
+             rel="noopener noreferrer">
+            LinkedIn ↗
           </a>
-          <a class="contact-email" href="mailto:YOUR_EMAIL@example.com">
-            YOUR_EMAIL@example.com ↗
+
+          <a class="button button-outline"
+             href="mailto:teokexuan@graduate.utm.my">
+            Gmail ↗
+          </a>
+
+          <a class="button button-outline"
+             href="https://github.com/kexuan531"
+             target="_blank"
+             rel="noopener noreferrer">
+            GitHub ↗
           </a>
         </div>
       </div>
@@ -285,12 +297,11 @@
   </main>
 
   <footer class="site-footer">
-    <a class="brand footer-brand" href="#home">KX<span>.</span></a>
     <p>Designed and built by Teo Ke Xuan · <span id="year"></span></p>
     <a href="#top" class="back-to-top">Back to top ↑</a>
   </footer>
 
-  <!-- PROJECT POPUP -->
+  <!-- PROJECT DETAILS POPUP -->
   <dialog class="project-dialog" id="project-dialog">
     <div class="dialog-header">
       <span class="eyebrow">PROJECT DETAILS</span>
