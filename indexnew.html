@@ -1,0 +1,139 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teo Ke Xuan | E-Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero" id="home">
+    <div class="hero-inner">
+      <div class="portrait-wrap">
+        <img src="profile.jpg" alt="Portrait of Teo Ke Xuan"
+             onerror="this.style.display='none';document.querySelector('.portrait-placeholder').style.display='grid';">
+        <div class="portrait-placeholder"><span>TKX</span><small>Add profile.jpg</small></div>
+      </div>
+      <p class="hero-kicker">SCST1133 · DATA ENGINEERING ECOSYSTEM</p>
+      <h1>TEO KE XUAN'S<br><span>E-PORTFOLIO</span></h1>
+      <p class="intro">
+        My name is Teo Ke Xuan. I am a first-year Bachelor of Computer Science
+        (Data Engineering) with Honours student at Universiti Teknologi Malaysia.
+        Welcome to my learning journey.
+      </p>
+      <a class="down-link" href="#about" aria-label="Scroll to About Me">↓</a>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Portfolio sections">
+    <div class="nav-inner">
+      <a class="active" href="#about">ABOUT ME</a>
+      <a href="#academics">ACADEMICS</a>
+      <a href="#education">EDUCATION</a>
+      <a href="#leadership">LEADERSHIP</a>
+      <a href="#achievements">ACHIEVEMENTS</a>
+      <a href="#skills">SKILLS</a>
+    </div>
+  </nav>
+
+  <main class="content">
+    <section class="panel" id="about">
+      <p class="section-number">01 / INTRODUCTION</p>
+      <h2>About Me</h2>
+      <p>
+        I am Teo Ke Xuan, a first-year student pursuing a Bachelor of Computer
+        Science (Data Engineering) with Honours at Universiti Teknologi Malaysia
+        (UTM). I am interested in programming, data and technology. I hope to
+        build my knowledge, strengthen my problem-solving skills and gain
+        practical experience through coursework, projects and teamwork.
+      </p>
+      <div class="profile-facts">
+        <div><span>UNIVERSITY</span><strong>Universiti Teknologi Malaysia</strong></div>
+        <div><span>PROGRAMME</span><strong>Computer Science (Data Engineering)</strong></div>
+        <div><span>COURSE</span><strong>SCST1133</strong></div>
+      </div>
+    </section>
+
+    <section class="panel" id="academics">
+      <p class="section-number">02 / LEARNING</p>
+      <h2>Academics</h2>
+      <p>
+        This section highlights the subjects, coursework and academic activities
+        that contribute to my development as a Computer Science student.
+      </p>
+      <div class="item-card">
+        <h3>SCST1133 – Data Engineering Ecosystem</h3>
+        <p>Add a short summary of the topics, tasks and knowledge you gained in this course.</p>
+      </div>
+      <div class="item-card">
+        <h3>Coursework and Assignments</h3>
+        <p>Add your actual assignment title, objective, tools used and what you contributed.</p>
+      </div>
+    </section>
+
+    <section class="panel" id="education">
+      <p class="section-number">03 / BACKGROUND</p>
+      <h2>Education</h2>
+      <div class="timeline">
+        <article><span class="year">CURRENT</span><div><h3>Universiti Teknologi Malaysia (UTM)</h3><p>Bachelor of Computer Science (Data Engineering) with Honours</p></div></article>
+        <article><span class="year">PREVIOUS</span><div><h3>UTM Foundation</h3><p>Foundation in Physical Science</p></div></article>
+      </div>
+    </section>
+
+    <section class="panel" id="leadership">
+      <p class="section-number">04 / TEAMWORK</p>
+      <h2>Leadership</h2>
+      <p>
+        Use this section to describe real leadership roles, group responsibilities
+        or occasions when you coordinated tasks and supported your teammates.
+      </p>
+      <div class="item-card">
+        <h3>Group Work and Collaboration</h3>
+        <p>Add the project or activity, your role, responsibilities and outcome. If you have not held a formal leadership role, you can describe teamwork instead.</p>
+      </div>
+    </section>
+
+    <section class="panel" id="achievements">
+      <p class="section-number">05 / MILESTONES</p>
+      <h2>Achievements</h2>
+      <p>
+        Add certificates, awards, completed training or meaningful milestones.
+        Include only achievements that you have actually received or completed.
+      </p>
+      <div class="item-card">
+        <h3>Certificates and Milestones</h3>
+        <p>Add the certificate or achievement name, issuing organisation and date.</p>
+      </div>
+    </section>
+
+    <section class="panel" id="skills">
+      <p class="section-number">06 / CAPABILITIES</p>
+      <h2>Skills</h2>
+      <p>These are areas I am developing through my studies and practice.</p>
+      <div class="skill-list">
+        <span>Programming</span><span>Problem Solving</span><span>Data Concepts</span>
+        <span>Communication</span><span>Teamwork</span><span>Digital Tools</span>
+      </div>
+      <p class="small-note">Edit this list to reflect your current skills and experience accurately.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>TEO KE XUAN · SCST1133 E-PORTFOLIO</p>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+  <script>
+    const sections = document.querySelectorAll('main section');
+    const links = document.querySelectorAll('.nav-inner a');
+    const updateActive = () => {
+      let current = 'about';
+      sections.forEach(section => {
+        if (window.scrollY >= section.offsetTop - 180) current = section.id;
+      });
+      links.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + current));
+    };
+    window.addEventListener('scroll', updateActive);
+    updateActive();
+  </script>
+</body>
+</html>
