@@ -4,366 +4,293 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Teo Ke Xuan — Data Engineering student at Universiti Teknologi Malaysia.">
+  <meta name="description" content="Teo Ke Xuan's personal portfolio">
   <title>Teo Ke Xuan | Portfolio</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
 </head>
 
 <body>
 
-  <!-- NAVIGATION -->
-  <header class="site-header" id="top">
-    <button class="menu-toggle" type="button"
-      aria-label="Toggle navigation"
-      aria-expanded="false"
-      aria-controls="site-nav">
-      <span></span>
-      <span></span>
-    </button>
-
-    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+  <!-- Navigation -->
+  <header class="navbar">
+    <nav class="nav-container">
       <a href="#about">About</a>
       <a href="#education">Education</a>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
-      <a href="#contact" class="nav-contact">Contact ↗</a>
+      <a href="#contact" class="contact-nav">Contact ↗</a>
     </nav>
   </header>
 
   <main>
 
-    <!-- HERO -->
+    <!-- Hero -->
     <section class="hero" id="home">
+      <div class="hero-container">
 
-      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-label">PERSONAL PORTFOLIO</p>
 
-        <h1>
-          Hello, I'm<br>
-          <span>Teo Ke Xuan.</span>
-        </h1>
+          <h1>
+            Hello, I'm<br>
+            <span>Teo Ke Xuan.</span>
+          </h1>
 
-        <p class="hero-description">
-          A Computer Science student at Universiti Teknologi Malaysia,
-          exploring the world of data, technology and creative problem-solving.
-        </p>
+          <p class="hero-description">
+            A Computer Science student at Universiti Teknologi Malaysia,
+            interested in technology, data and creative problem-solving.
+          </p>
 
-        <div class="hero-actions">
-          <a class="button button-light" href="#projects">
-            Explore my work ↓
-          </a>
+          <div class="hero-buttons">
+            <a href="#projects" class="primary-button">
+              Explore my work ↓
+            </a>
 
-          <a class="text-link hero-link" href="#about">
-            More about me ↗
-          </a>
+            <a href="#about" class="text-button">
+              About me ↗
+            </a>
+          </div>
         </div>
-      </div>
 
-      <div class="hero-photo-wrap">
-        <div class="photo-frame">
+        <div class="hero-image-container">
           <img
             src="profile.jpg"
             alt="Portrait of Teo Ke Xuan"
-            class="hero-photo">
+            class="hero-photo"
+          >
         </div>
+
       </div>
-
-      <a class="scroll-cue" href="#about">
-        SCROLL TO EXPLORE ↓
-      </a>
-
     </section>
 
-    <!-- ABOUT ME -->
+    <!-- About Me -->
     <section class="section about-section" id="about">
+      <div class="section-inner">
+        <p class="section-label">01 — INTRODUCTION</p>
+        <h2>About me</h2>
 
-      <div class="section-heading">
-        <p class="eyebrow">01 — INTRODUCTION</p>
-        <h2>About me<span>.</span></h2>
-      </div>
-
-      <div class="about-grid">
-
-        <p class="about-lead">
-          I’m a first-year Data Engineering student at
-          Universiti Teknologi Malaysia (UTM).
-        </p>
-
-        <div class="about-copy">
+        <div class="about-content">
           <p>
-            I’m just beginning my journey in programming and GitHub.
-            I’m excited to learn new things, explore technology
-            and collaborate on different projects.
+            Hello! I'm Teo Ke Xuan, a first-year Computer Science
+            student majoring in Data Engineering at Universiti
+            Teknologi Malaysia (UTM).
+          </p>
+
+          <p>
+            I enjoy learning new technologies, developing my
+            programming skills and exploring how data can solve
+            real-world problems.
           </p>
         </div>
-
       </div>
     </section>
 
-    <!-- EDUCATION -->
+    <!-- Education -->
     <section class="section education-section" id="education">
+      <div class="section-inner">
+        <p class="section-label">02 — MY BACKGROUND</p>
+        <h2>Education</h2>
 
-      <div class="section-heading">
-        <p class="eyebrow">02 — MY JOURNEY</p>
-        <h2>Education<span>.</span></h2>
+        <div class="education-list">
 
-        <p class="section-intro">
-          My academic journey and educational background.
-        </p>
-      </div>
-
-      <div class="timeline">
-
-        <article class="timeline-item">
-          <div class="timeline-date">CURRENT</div>
-
-          <div class="timeline-content">
-            <h3>Universiti Teknologi Malaysia (UTM)</h3>
-
-            <p class="timeline-subtitle">
-              Bachelor of Computer Science (Data Engineering) with Honours
-            </p>
-
-            <p>
-              Building a foundation in computing, programming
-              and data-related concepts.
-            </p>
+          <div class="education-item">
+            <div class="education-year">2026 — PRESENT</div>
+            <div>
+              <h3>Universiti Teknologi Malaysia (UTM)</h3>
+              <p>
+                Bachelor of Computer Science
+                (Data Engineering) with Honours
+              </p>
+            </div>
           </div>
-        </article>
 
-        <article class="timeline-item">
-          <div class="timeline-date">PRE-UNIVERSITY</div>
-
-          <div class="timeline-content">
-            <h3>UTM Foundation</h3>
-
-            <p class="timeline-subtitle">
-              Physical Science
-            </p>
-
-            <p>
-              Developed foundational knowledge in physical science.
-            </p>
+          <div class="education-item">
+            <div class="education-year">FOUNDATION</div>
+            <div>
+              <h3>UTM Foundation</h3>
+              <p>Physical Science</p>
+            </div>
           </div>
-        </article>
 
-        <article class="timeline-item">
-          <div class="timeline-date">SECONDARY SCHOOL</div>
-
-          <div class="timeline-content">
-            <h3>SMK Yong Peng</h3>
-
-            <p class="timeline-subtitle">
-              Secondary Education
-            </p>
+          <div class="education-item">
+            <div class="education-year">SECONDARY SCHOOL</div>
+            <div>
+              <h3>SMK Yong Peng</h3>
+              <p>Secondary Education</p>
+            </div>
           </div>
-        </article>
 
+        </div>
       </div>
     </section>
 
-    <!-- MY PROJECTS -->
+    <!-- Projects -->
     <section class="section projects-section" id="projects">
-
-      <div class="section-heading">
-        <p class="eyebrow">03 — SELECTED WORK</p>
-        <h2>My Projects<span>.</span></h2>
+      <div class="section-inner">
+        <p class="section-label">03 — MY WORK</p>
+        <h2>My Projects</h2>
 
         <p class="section-intro">
-          A selection of coursework and personal work.
-          Select a card to read more.
+          Activities and coursework from my learning journey.
         </p>
-      </div>
 
-      <div class="project-grid">
+        <div class="project-grid">
 
-        <button class="project-card"
-          type="button"
-          data-project="academic">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <img
+              src="industry-talk.webp"
+              alt="Creative Thinking Industry Talk"
+              class="project-image"
+            >
 
-          <span class="project-top">
-            <span>ACADEMIC PROJECT</span>
-            <span>↗</span>
-          </span>
+            <div class="project-content">
+              <p class="project-category">INDUSTRY TALK</p>
 
-          <span class="project-number">01</span>
+              <h3>Industry Talks – Creative Thinking</h3>
 
-          <span class="project-title">
-            Student Academic Performance Assistant System
-          </span>
+              <p>
+                Exploring creative thinking, problem-solving
+                and new ideas through an industry talk.
+              </p>
 
-          <span class="project-description">
-            A coursework project focused on weighted marks,
-            grading logic and presenting academic performance clearly.
-          </span>
+              <details class="project-details">
+                <summary>Read more ↗</summary>
+                <p>
+                  This activity provided an opportunity to learn
+                  about creative thinking and how different
+                  approaches can be used to solve problems.
+                </p>
+              </details>
+            </div>
+          </article>
 
-          <span class="project-tags">
-            <span>Problem Solving</span>
-            <span>Flowchart</span>
-          </span>
+          <!-- Project 2 -->
+          <article class="project-card">
+            <img
+              src="industry-talk-ortech.webp"
+              alt="ORTECH Industry Visit"
+              class="project-image"
+            >
 
-          <span class="project-open">
-            View details ↗
-          </span>
-        </button>
+            <div class="project-content">
+              <p class="project-category">INDUSTRY VISIT</p>
 
-        <button class="project-card"
-          type="button"
-          data-project="digital">
+              <h3>Industry Visit – ORTECH</h3>
 
-          <span class="project-top">
-            <span>COURSEWORK</span>
-            <span>↗</span>
-          </span>
+              <p>
+                Learning about industry practices and
+                real-world applications of data and technology.
+              </p>
 
-          <span class="project-number">02</span>
+              <details class="project-details">
+                <summary>Read more ↗</summary>
+                <p>
+                  This industry visit offered insights into
+                  how organisations use technology and data
+                  in their business operations.
+                </p>
+              </details>
+            </div>
+          </article>
 
-          <span class="project-title">
-            SCST1133 Digital Tools
-          </span>
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="prime-video-cover">
+              <span>prime video</span>
+            </div>
 
-          <span class="project-description">
-            A collection of learning activities and coursework
-            related to digital tools and the data engineering ecosystem.
-          </span>
+            <div class="project-content">
+              <p class="project-category">CASE STUDY</p>
 
-          <span class="project-tags">
-            <span>Digital Tools</span>
-            <span>Learning</span>
-          </span>
+              <h3>Case Study – Prime Video</h3>
 
-          <span class="project-open">
-            View details ↗
-          </span>
-        </button>
+              <p>
+                Exploring Prime Video as a digital
+                streaming platform through a case study.
+              </p>
 
-        <button class="project-card"
-          type="button"
-          data-project="portfolio">
+              <details class="project-details">
+                <summary>Read more ↗</summary>
+                <p>
+                  This case study examines Prime Video as a
+                  digital streaming service and explores
+                  its role in the digital ecosystem.
+                </p>
+              </details>
+            </div>
+          </article>
 
-          <span class="project-top">
-            <span>PERSONAL WORK</span>
-            <span>↗</span>
-          </span>
-
-          <span class="project-number">03</span>
-
-          <span class="project-title">
-            Personal Portfolio Website
-          </span>
-
-          <span class="project-description">
-            A responsive website created to introduce myself
-            and share my education, skills and selected work.
-          </span>
-
-          <span class="project-tags">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-          </span>
-
-          <span class="project-open">
-            View details ↗
-          </span>
-        </button>
-
+        </div>
       </div>
     </section>
 
-    <!-- SKILLS -->
+    <!-- Skills -->
     <section class="section skills-section" id="skills">
-
-      <div class="section-heading">
-        <p class="eyebrow">04 — TOOLKIT</p>
-        <h2>Skills<span>.</span></h2>
+      <div class="section-inner">
+        <p class="section-label">04 — TOOLKIT</p>
+        <h2>Skills and Tools</h2>
 
         <p class="section-intro">
-          Skills and tools I am currently learning.
+          Skills and tools I am currently learning and practising.
         </p>
-      </div>
 
-      <div class="skills-layout">
+        <div class="skills-grid">
 
-        <article class="skill-group">
-          <span class="skill-index">01</span>
-
-          <div>
+          <div class="skill-item">
             <h3>Programming</h3>
-
-            <div class="skill-list">
+            <div class="skill-tags">
               <span>Python</span>
               <span>C++</span>
             </div>
           </div>
-        </article>
 
-        <article class="skill-group">
-          <span class="skill-index">02</span>
-
-          <div>
+          <div class="skill-item">
             <h3>Web Development</h3>
-
-            <div class="skill-list">
+            <div class="skill-tags">
               <span>HTML</span>
               <span>CSS</span>
               <span>JavaScript</span>
             </div>
           </div>
-        </article>
 
-        <article class="skill-group">
-          <span class="skill-index">03</span>
-
-          <div>
+          <div class="skill-item">
             <h3>Tools</h3>
-
-            <div class="skill-list">
+            <div class="skill-tags">
               <span>Git</span>
               <span>GitHub</span>
               <span>VS Code</span>
             </div>
           </div>
-        </article>
 
+        </div>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section class="contact-section" id="contact">
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="section-inner">
+        <p class="section-label">05 — GET IN TOUCH</p>
+        <h2>Contact</h2>
 
-      <div class="contact-inner">
-
-        <p class="eyebrow">05 — GET IN TOUCH</p>
-
-        <h2>Let’s connect<span>.</span></h2>
-
-        <p>
-          I’m always open to learning, collaboration
-          and connecting with people who share an interest
-          in technology and data.
+        <p class="contact-description">
+          Feel free to connect with me.
         </p>
 
-        <div class="contact-actions">
+        <div class="contact-links">
 
-          <a class="button button-light"
+          <a href="mailto:teokexuan@graduate.utm.my">
+            Email ↗
+          </a>
+
+          <a
             href="https://www.linkedin.com/in/teo-ke-xuan-b1098b442/"
             target="_blank"
             rel="noopener noreferrer">
             LinkedIn ↗
           </a>
 
-          <a class="button button-outline"
-            href="mailto:teokexuan@graduate.utm.my">
-            Gmail ↗
-          </a>
-
-          <a class="button button-outline"
+          <a
             href="https://github.com/kexuan531"
             target="_blank"
             rel="noopener noreferrer">
@@ -376,40 +303,11 @@
 
   </main>
 
-  <!-- FOOTER -->
-  <footer class="site-footer">
-
-    <p>
-      Designed and built by Teo Ke Xuan ·
-      <span id="year"></span>
-    </p>
-
-    <a href="#top" class="back-to-top">
-      Back to top ↑
-    </a>
-
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Teo Ke Xuan. All rights reserved.</p>
   </footer>
 
-  <!-- PROJECT DETAILS POPUP -->
-  <dialog class="project-dialog" id="project-dialog">
-
-    <div class="dialog-header">
-      <span class="eyebrow">PROJECT DETAILS</span>
-
-      <button class="dialog-close"
-        type="button"
-        aria-label="Close">
-        ×
-      </button>
-    </div>
-
-    <h2 id="dialog-title"></h2>
-
-    <p id="dialog-description"></p>
-
-    <div class="dialog-meta" id="dialog-meta"></div>
-
-  </dialog>
-
+  <script src="script.js"></script>
 </body>
 </html>
