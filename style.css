@@ -356,6 +356,7 @@ img {
 }
 
 .project-card {
+  display: block;
   min-width: 0;
   width: 100%;
   padding: 0;
@@ -365,6 +366,7 @@ img {
   background: #fff;
   cursor: pointer;
   text-align: left;
+  text-decoration: none;
   transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
 }
 
@@ -545,7 +547,7 @@ img {
   color: #fff;
 }
 
-/* Project details dialog */
+/* Project details dialog - retained for compatibility */
 
 .project-dialog {
   width: min(560px, calc(100% - 32px));
@@ -750,13 +752,10 @@ img {
   }
 }
 
-/* =====================================
-   ORIGINAL PORTFOLIO STYLE ADJUSTMENTS
-   ===================================== */
+/* Original typography and visual adjustments */
 
-/* 1. Original typography */
 body {
-    font-family: 'DM Sans', Arial, sans-serif;
+  font-family: 'DM Sans', Arial, sans-serif;
 }
 
 .hero h1,
@@ -767,76 +766,71 @@ body {
 .project-title,
 .project-dialog h2,
 .skill-group h3 {
-    font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Playfair Display', Georgia, serif;
 }
 
-/* 2. Straight profile photo */
+/* Straight profile photo */
+
 .photo-frame {
-    transform: rotate(0deg) !important;
-    rotate: 0deg !important;
-    transform-origin: center center !important;
+  transform: rotate(0deg) !important;
+  rotate: 0deg !important;
+  transform-origin: center center !important;
+  border: 1px solid rgba(16, 29, 50, 0.18);
+  padding: 12px;
 }
 
 .hero-photo {
-    transform: none !important;
-    rotate: 0deg !important;
-    object-fit: cover;
+  transform: none !important;
+  rotate: 0deg !important;
+  object-fit: cover;
 }
 
-/* 3. Navigation bar */
+/* Navigation bar */
+
 .site-header {
-    background: #101d32;
-    min-height: 76px;
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
+  background: #101d32;
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
 }
 
 .site-nav {
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    gap: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 38px;
 }
 
 .site-nav a {
-    color: #ffffff;
-    font-family: 'DM Sans', Arial, sans-serif;
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.02em;
+  color: #ffffff;
+  font-family: 'DM Sans', Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
 }
 
 .site-nav a:hover {
-    color: #c49a67;
+  color: #c49a67;
 }
 
 .site-nav .nav-contact {
-    color: #ffffff !important;
-    border: 1px solid rgba(255, 255, 255, 0.6) !important;
-    border-radius: 999px !important;
-    padding: 9px 18px !important;
-    text-decoration: none !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.6) !important;
+  border-radius: 999px !important;
+  padding: 9px 18px !important;
+  text-decoration: none !important;
 }
 
-/* 4. Original cream hero background */
+/* Hero background */
+
 .hero {
-    background: #f2eee6;
+  background: #f2eee6;
 }
 
-/* 5. Keep profile image frame straight */
-.photo-frame {
-    border: 1px solid rgba(16, 29, 50, 0.18);
-    padding: 12px;
-}
+/* Project cards are clickable links */
 
-/* Mobile navigation */
-@media (max-width: 650px) {
-    .site-header {
-        justify-content: flex-end;
-    }
-
-    .site-nav {
-        gap: 0;
-    }
+.project-card {
+  display: block;
+  text-decoration: none;
 }
