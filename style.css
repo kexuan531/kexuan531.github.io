@@ -85,8 +85,10 @@ img {
 
 .site-nav .nav-contact {
   color: #fff;
-  border-bottom: 1px solid var(--accent);
-  padding-bottom: 5px;
+  border: 1px solid rgba(255,255,255,.55);
+  border-radius: 999px;
+  padding: 9px 18px;
+  text-decoration: none;
 }
 
 .menu-toggle {
@@ -194,7 +196,8 @@ img {
   aspect-ratio: 4 / 5;
   padding: 12px;
   border: 1px solid rgba(16,29,50,.18);
-  transform: rotate(2deg);
+  transform: rotate(0deg) !important;
+  rotate: 0deg !important;
 }
 
 .hero-photo {
@@ -769,13 +772,14 @@ body {
 
 /* 2. Straight profile photo */
 .photo-frame {
-    transform: none !important;
-    rotate: none !important;
+    transform: rotate(0deg) !important;
+    rotate: 0deg !important;
+    transform-origin: center center !important;
 }
 
 .hero-photo {
     transform: none !important;
-    rotate: none !important;
+    rotate: 0deg !important;
     object-fit: cover;
 }
 
@@ -808,7 +812,11 @@ body {
 }
 
 .site-nav .nav-contact {
-    color: #ffffff;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.6) !important;
+    border-radius: 999px !important;
+    padding: 9px 18px !important;
+    text-decoration: none !important;
 }
 
 /* 4. Original cream hero background */
