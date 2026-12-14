@@ -725,3 +725,67 @@ button {
   background: #e8eeee;
   color: #08172b;
 }
+
+
+/* ===== NEW HERO COLOUR DESIGN ===== */
+
+/* Top navigation bar */
+.site-header {
+  background: #08172b;
+  color: #ffffff;
+}
+
+.site-nav a {
+  color: #ffffff;
+}
+
+.site-nav a:hover {
+  color: #8bb9b2;
+}
+
+/* Hero background changed to cream */
+.hero {
+  background: #f7f6f2;
+  color: #08172b;
+}
+
+/* Main heading */
+.hero h1,
+.hero h1 span {
+  color: #08172b;
+}
+
+/* Description */
+.hero-description {
+  color: #68727c;
+}
+
+/* Small text */
+.hero-eyebrow,
+.photo-caption,
+.scroll-cue {
+  color: #68727c;
+}
+
+/* More about me link */
+.hero-link {
+  color: #08172b;
+  border-color: #08172b;
+}
+
+.hero-link:hover {
+  color: #527c78;
+  border-color: #527c78;
+}
+
+/* Explore my work button */
+.hero .button-light {
+  background: #08172b;
+  color: #ffffff;
+}
+
+.hero .button-light:hover {
+  background: #243b55;
+  color: #ffffff;
+}
+
