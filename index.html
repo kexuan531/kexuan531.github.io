@@ -1,299 +1,424 @@
-
 <!DOCTYPE html>
+<!-- saved from url=(0036)https://kexuan531.github.io/#contact -->
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Teo Ke Xuan's personal portfolio">
+  <meta name="description" content="Teo Ke Xuan — Data Engineering student at Universiti Teknologi Malaysia.">
   <title>Teo Ke Xuan | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./Teo Ke Xuan _ Portfolio_files/css2" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+
+  <style>
+    /* Project image additions only; the original portfolio styling remains intact. */
+    .project-card-with-image {
+      display: block;
+      padding: 0;
+      overflow: hidden;
+      text-align: left;
+      width: 100%;
+    }
+
+    .project-card-image {
+      display: block;
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .project-card-body {
+      display: flex;
+      flex-direction: column;
+      padding: 24px;
+    }
+
+    .project-card-with-image .project-top,
+    .project-card-with-image .project-number,
+    .project-card-with-image .project-title,
+    .project-card-with-image .project-description,
+    .project-card-with-image .project-tags,
+    .project-card-with-image .project-open {
+      display: block;
+    }
+
+    .project-card-with-image .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .project-card-with-image .project-tags span {
+      display: inline-block;
+    }
+
+    @media (max-width: 700px) {
+      .project-card-image {
+        height: 190px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-  <!-- Navigation -->
-  <header class="navbar">
-    <nav class="nav-container">
-      <a href="#about">About</a>
-      <a href="#education">Education</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact" class="contact-nav">Contact ↗</a>
+  <!-- NAVIGATION -->
+  <header class="site-header" id="top">
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="https://kexuan531.github.io/#about">About</a>
+      <a href="https://kexuan531.github.io/#education">Education</a>
+      <a href="https://kexuan531.github.io/#projects">Projects</a>
+      <a href="https://kexuan531.github.io/#skills">Skills</a>
+      <a href="https://kexuan531.github.io/#contact" class="nav-contact">Contact ↗</a>
     </nav>
   </header>
 
   <main>
 
-    <!-- Hero -->
+    <!-- HERO -->
     <section class="hero" id="home">
-      <div class="hero-container">
 
-        <div class="hero-text">
-          <p class="hero-label">PERSONAL PORTFOLIO</p>
+      <div class="hero-content">
+        <h1>
+          Hello, I'm<br>
+          <span>Teo Ke Xuan.</span>
+        </h1>
 
-          <h1>
-            Hello, I'm<br>
-            <span>Teo Ke Xuan.</span>
-          </h1>
+        <p class="hero-description">
+          A Computer Science student at Universiti Teknologi Malaysia,
+          exploring the world of data, technology and creative problem-solving.
+        </p>
 
-          <p class="hero-description">
-            A Computer Science student at Universiti Teknologi Malaysia,
-            interested in technology, data and creative problem-solving.
-          </p>
+        <div class="hero-actions">
+          <a class="button button-light" href="https://kexuan531.github.io/#projects">
+            Explore my work ↓
+          </a>
 
-          <div class="hero-buttons">
-            <a href="#projects" class="primary-button">
-              Explore my work ↓
-            </a>
-
-            <a href="#about" class="text-button">
-              About me ↗
-            </a>
-          </div>
+          <a class="text-link hero-link" href="https://kexuan531.github.io/#about">
+            More about me ↗
+          </a>
         </div>
-
-        <div class="hero-image-container">
-          <img
-            src="profile.jpg"
-            alt="Portrait of Teo Ke Xuan"
-            class="hero-photo"
-          >
-        </div>
-
       </div>
+
+      <div class="hero-photo-wrap">
+        <div class="photo-frame">
+          <img src="profile.jpg" alt="Portrait of Teo Ke Xuan" class="hero-photo">
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="https://kexuan531.github.io/#about">
+        SCROLL TO EXPLORE ↓
+      </a>
+
     </section>
 
-    <!-- About Me -->
+    <!-- ABOUT ME -->
     <section class="section about-section" id="about">
-      <div class="section-inner">
-        <p class="section-label">01 — INTRODUCTION</p>
-        <h2>About me</h2>
 
-        <div class="about-content">
-          <p>
-            Hello! I'm Teo Ke Xuan, a first-year Computer Science
-            student majoring in Data Engineering at Universiti
-            Teknologi Malaysia (UTM).
-          </p>
+      <div class="section-heading">
+        <p class="eyebrow">01 — INTRODUCTION</p>
+        <h2>About me<span>.</span></h2>
+      </div>
 
+      <div class="about-grid">
+
+        <p class="about-lead">
+          I’m a first-year Data Engineering student at
+          Universiti Teknologi Malaysia (UTM).
+        </p>
+
+        <div class="about-copy">
           <p>
-            I enjoy learning new technologies, developing my
-            programming skills and exploring how data can solve
-            real-world problems.
+            I’m just beginning my journey in programming and GitHub.
+            I’m excited to learn new things, explore technology
+            and collaborate on different projects.
           </p>
         </div>
+
       </div>
     </section>
 
-    <!-- Education -->
+    <!-- EDUCATION -->
     <section class="section education-section" id="education">
-      <div class="section-inner">
-        <p class="section-label">02 — MY BACKGROUND</p>
-        <h2>Education</h2>
 
-        <div class="education-list">
+      <div class="section-heading">
+        <p class="eyebrow">02 — MY JOURNEY</p>
+        <h2>Education<span>.</span></h2>
 
-          <div class="education-item">
-            <div class="education-year">2026 — PRESENT</div>
-            <div>
-              <h3>Universiti Teknologi Malaysia (UTM)</h3>
-              <p>
-                Bachelor of Computer Science
-                (Data Engineering) with Honours
-              </p>
-            </div>
+        <p class="section-intro">
+          My academic journey and educational background.
+        </p>
+      </div>
+
+      <div class="timeline">
+
+        <article class="timeline-item">
+          <div class="timeline-date">CURRENT</div>
+
+          <div class="timeline-content">
+            <h3>Universiti Teknologi Malaysia (UTM)</h3>
+
+            <p class="timeline-subtitle">
+              Bachelor of Computer Science (Data Engineering) with Honours
+            </p>
+
+            <p>
+              Building a foundation in computing, programming
+              and data-related concepts.
+            </p>
           </div>
+        </article>
 
-          <div class="education-item">
-            <div class="education-year">FOUNDATION</div>
-            <div>
-              <h3>UTM Foundation</h3>
-              <p>Physical Science</p>
-            </div>
+        <article class="timeline-item">
+          <div class="timeline-date">PRE-UNIVERSITY</div>
+
+          <div class="timeline-content">
+            <h3>UTM Foundation</h3>
+
+            <p class="timeline-subtitle">
+              Physical Science
+            </p>
+
+            <p>
+              Developed foundational knowledge in physical science.
+            </p>
           </div>
+        </article>
 
-          <div class="education-item">
-            <div class="education-year">SECONDARY SCHOOL</div>
-            <div>
-              <h3>SMK Yong Peng</h3>
-              <p>Secondary Education</p>
-            </div>
+        <article class="timeline-item">
+          <div class="timeline-date">SECONDARY SCHOOL</div>
+
+          <div class="timeline-content">
+            <h3>SMK Yong Peng</h3>
+
+            <p class="timeline-subtitle">
+              Secondary Education
+            </p>
           </div>
+        </article>
 
-        </div>
       </div>
     </section>
 
-    <!-- Projects -->
+    <!-- MY PROJECTS -->
     <section class="section projects-section" id="projects">
-      <div class="section-inner">
-        <p class="section-label">03 — MY WORK</p>
-        <h2>My Projects</h2>
+
+      <div class="section-heading">
+        <p class="eyebrow">03 — SELECTED WORK</p>
+        <h2>My Projects<span>.</span></h2>
 
         <p class="section-intro">
-          Activities and coursework from my learning journey.
+          A selection of coursework and personal work.
+          Select a card to read more.
         </p>
+      </div>
 
-        <div class="project-grid">
+      <div class="project-grid">
 
-          <!-- Project 1 -->
-          <article class="project-card">
-            <img
-              src="industry-talk.webp"
-              alt="Creative Thinking Industry Talk"
-              class="project-image"
-            >
+        <!-- PROJECT 1 -->
+        <button class="project-card project-card-with-image" type="button" data-project="creative">
 
-            <div class="project-content">
-              <p class="project-category">INDUSTRY TALK</p>
+          <img
+            class="project-card-image"
+            src="industry-talk.webp"
+            alt="Creative Thinking industry talk poster"
+          >
 
-              <h3>Industry Talks – Creative Thinking</h3>
+          <span class="project-card-body">
 
-              <p>
-                Exploring creative thinking, problem-solving
-                and new ideas through an industry talk.
-              </p>
+            <span class="project-top">
+              <span>INDUSTRY TALK</span>
+              <span>↗</span>
+            </span>
 
-              <details class="project-details">
-                <summary>Read more ↗</summary>
-                <p>
-                  This activity provided an opportunity to learn
-                  about creative thinking and how different
-                  approaches can be used to solve problems.
-                </p>
-              </details>
-            </div>
-          </article>
+            <span class="project-number">01</span>
 
-          <!-- Project 2 -->
-          <article class="project-card">
-            <img
-              src="industry-talk-ortech.webp"
-              alt="ORTECH Industry Visit"
-              class="project-image"
-            >
+            <span class="project-title">
+              Industry Talks – Creative Thinking
+            </span>
 
-            <div class="project-content">
-              <p class="project-category">INDUSTRY VISIT</p>
+            <span class="project-description">
+              Exploring creative thinking, problem-solving and new ideas through an industry talk.
+            </span>
 
-              <h3>Industry Visit – ORTECH</h3>
+            <span class="project-tags">
+              <span>Creative Thinking</span>
+              <span>Industry Talk</span>
+            </span>
 
-              <p>
-                Learning about industry practices and
-                real-world applications of data and technology.
-              </p>
+            <span class="project-open">View details ↗</span>
 
-              <details class="project-details">
-                <summary>Read more ↗</summary>
-                <p>
-                  This industry visit offered insights into
-                  how organisations use technology and data
-                  in their business operations.
-                </p>
-              </details>
-            </div>
-          </article>
+          </span>
+        </button>
 
-          <!-- Project 3 -->
-          <article class="project-card">
-            <div class="prime-video-cover">
-              <span>prime video</span>
-            </div>
+        <!-- PROJECT 2 -->
+        <button class="project-card project-card-with-image" type="button" data-project="ortech">
 
-            <div class="project-content">
-              <p class="project-category">CASE STUDY</p>
+          <img
+            class="project-card-image"
+            src="industry-talk-ortech.webp"
+            alt="ORTECH industry visit poster"
+          >
 
-              <h3>Case Study – Prime Video</h3>
+          <span class="project-card-body">
 
-              <p>
-                Exploring Prime Video as a digital
-                streaming platform through a case study.
-              </p>
+            <span class="project-top">
+              <span>INDUSTRY VISIT</span>
+              <span>↗</span>
+            </span>
 
-              <details class="project-details">
-                <summary>Read more ↗</summary>
-                <p>
-                  This case study examines Prime Video as a
-                  digital streaming service and explores
-                  its role in the digital ecosystem.
-                </p>
-              </details>
-            </div>
-          </article>
+            <span class="project-number">02</span>
 
-        </div>
+            <span class="project-title">
+              Industry Visit – ORTECH
+            </span>
+
+            <span class="project-description">
+              Learning about industry practices, data analytics and real-world business applications.
+            </span>
+
+            <span class="project-tags">
+              <span>ORTECH</span>
+              <span>Industry Visit</span>
+            </span>
+
+            <span class="project-open">View details ↗</span>
+
+          </span>
+        </button>
+
+        <!-- PROJECT 3 -->
+        <button class="project-card project-card-with-image" type="button" data-project="primevideo">
+
+          <img
+            class="project-card-image"
+            src="prime-video.jpg"
+            alt="Prime Video case study cover"
+          >
+
+          <span class="project-card-body">
+
+            <span class="project-top">
+              <span>CASE STUDY</span>
+              <span>↗</span>
+            </span>
+
+            <span class="project-number">03</span>
+
+            <span class="project-title">
+              Case Study – Prime Video
+            </span>
+
+            <span class="project-description">
+              Exploring Prime Video as a digital streaming platform through a case study.
+            </span>
+
+            <span class="project-tags">
+              <span>Prime Video</span>
+              <span>Case Study</span>
+            </span>
+
+            <span class="project-open">View details ↗</span>
+
+          </span>
+        </button>
+
       </div>
     </section>
 
-    <!-- Skills -->
+    <!-- SKILLS -->
     <section class="section skills-section" id="skills">
-      <div class="section-inner">
-        <p class="section-label">04 — TOOLKIT</p>
-        <h2>Skills and Tools</h2>
+
+      <div class="section-heading">
+        <p class="eyebrow">04 — TOOLKIT</p>
+        <h2>Skills<span>.</span></h2>
 
         <p class="section-intro">
-          Skills and tools I am currently learning and practising.
+          Skills and tools I am currently learning.
         </p>
+      </div>
 
-        <div class="skills-grid">
+      <div class="skills-layout">
 
-          <div class="skill-item">
+        <article class="skill-group">
+          <span class="skill-index">01</span>
+
+          <div>
             <h3>Programming</h3>
-            <div class="skill-tags">
+
+            <div class="skill-list">
               <span>Python</span>
               <span>C++</span>
             </div>
           </div>
+        </article>
 
-          <div class="skill-item">
+        <article class="skill-group">
+          <span class="skill-index">02</span>
+
+          <div>
             <h3>Web Development</h3>
-            <div class="skill-tags">
+
+            <div class="skill-list">
               <span>HTML</span>
               <span>CSS</span>
               <span>JavaScript</span>
             </div>
           </div>
+        </article>
 
-          <div class="skill-item">
+        <article class="skill-group">
+          <span class="skill-index">03</span>
+
+          <div>
             <h3>Tools</h3>
-            <div class="skill-tags">
+
+            <div class="skill-list">
               <span>Git</span>
               <span>GitHub</span>
               <span>VS Code</span>
             </div>
           </div>
+        </article>
 
-        </div>
       </div>
     </section>
 
-    <!-- Contact -->
-    <section class="section contact-section" id="contact">
-      <div class="section-inner">
-        <p class="section-label">05 — GET IN TOUCH</p>
-        <h2>Contact</h2>
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
 
-        <p class="contact-description">
-          Feel free to connect with me.
+      <div class="contact-inner">
+
+        <p class="eyebrow">05 — GET IN TOUCH</p>
+
+        <h2>Let’s connect<span>.</span></h2>
+
+        <p>
+          I’m always open to learning, collaboration
+          and connecting with people who share an interest
+          in technology and data.
         </p>
 
-        <div class="contact-links">
+        <div class="contact-actions">
 
-          <a href="mailto:teokexuan@graduate.utm.my">
-            Email ↗
-          </a>
-
-          <a
-            href="https://www.linkedin.com/in/teo-ke-xuan-b1098b442/"
-            target="_blank"
-            rel="noopener noreferrer">
+          <a class="button button-light" href="https://www.linkedin.com/in/teo-ke-xuan-b1098b442/" target="_blank" rel="noopener noreferrer">
             LinkedIn ↗
           </a>
 
-          <a
-            href="https://github.com/kexuan531"
-            target="_blank"
-            rel="noopener noreferrer">
+          <a class="button button-outline" href="mailto:teokexuan@graduate.utm.my">
+            Gmail ↗
+          </a>
+
+          <a class="button button-outline" href="https://github.com/kexuan531" target="_blank" rel="noopener noreferrer">
             GitHub ↗
           </a>
 
@@ -303,11 +428,126 @@
 
   </main>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <p>© <span id="year"></span> Teo Ke Xuan. All rights reserved.</p>
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <p>
+      Designed and built by Teo Ke Xuan ·
+      <span id="year">2026</span>
+    </p>
+
+    <a href="https://kexuan531.github.io/#top" class="back-to-top">
+      Back to top ↑
+    </a>
+
   </footer>
 
-  <script src="script.js"></script>
+  <!-- PROJECT DETAILS POPUP -->
+  <dialog class="project-dialog" id="project-dialog">
+
+    <div class="dialog-header">
+      <span class="eyebrow">PROJECT DETAILS</span>
+
+      <button class="dialog-close" type="button" aria-label="Close">
+        ×
+      </button>
+    </div>
+
+    <h2 id="dialog-title">Industry Talks – Creative Thinking</h2>
+
+    <p id="dialog-description">
+      This industry talk explores creative thinking, problem-solving and new ideas.
+      Add your own notes, key takeaways and reflection from the session here.
+    </p>
+
+    <div class="dialog-meta" id="dialog-meta">
+      <span>Industry Talk</span>
+      <span>Creative Thinking</span>
+    </div>
+
+  </dialog>
+
+  <!-- PROJECT POPUP SCRIPT -->
+  <script>
+    (() => {
+
+      const details = {
+
+        creative: {
+          title: 'Industry Talks – Creative Thinking',
+          description: 'This industry talk explores creative thinking, problem-solving and new ideas. Add your own notes, key takeaways and reflection from the session here.',
+          tags: ['Industry Talk', 'Creative Thinking']
+        },
+
+        ortech: {
+          title: 'Industry Visit – ORTECH',
+          description: 'This industry visit introduces ORTECH and offers insights into industry practices, data analytics and real-world business applications. Add your actual visit observations and learning outcomes here.',
+          tags: ['Industry Visit', 'ORTECH']
+        },
+
+        primevideo: {
+          title: 'Case Study – Prime Video',
+          description: 'This case study explores Prime Video as a digital streaming platform. Add your case analysis, findings and learning outcomes here.',
+          tags: ['Case Study', 'Prime Video']
+        }
+
+      };
+
+      document.addEventListener('click', (event) => {
+
+        const card = event.target.closest('.project-card[data-project]');
+
+        if (!card) return;
+
+        const item = details[card.dataset.project];
+
+        if (!item) return;
+
+        event.preventDefault();
+        event.stopImmediatePropagation();
+
+        const dialog = document.getElementById('project-dialog');
+
+        if (!dialog) return;
+
+        document.getElementById('dialog-title').textContent = item.title;
+
+        document.getElementById('dialog-description').textContent = item.description;
+
+        const meta = document.getElementById('dialog-meta');
+
+        meta.replaceChildren(
+          ...item.tags.map(tag => {
+            const span = document.createElement('span');
+            span.textContent = tag;
+            return span;
+          })
+        );
+
+        if (!dialog.open) {
+          dialog.showModal();
+        }
+
+      }, true);
+
+      const dialog = document.getElementById('project-dialog');
+
+      const close = dialog && dialog.querySelector('.dialog-close');
+
+      if (close) {
+        close.addEventListener('click', () => dialog.close());
+      }
+
+      if (dialog) {
+        dialog.addEventListener('click', event => {
+          if (event.target === dialog) {
+            dialog.close();
+          }
+        });
+      }
+
+    })();
+  </script>
+
 </body>
 </html>
