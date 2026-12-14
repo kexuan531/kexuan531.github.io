@@ -714,3 +714,14 @@ button {
     transition-duration: .01ms !important;
   }
 }
+
+/* Change hero button from teal to white */
+.hero .button-light {
+  background: #ffffff;
+  color: #08172b;
+}
+
+.hero .button-light:hover {
+  background: #e8eeee;
+  color: #08172b;
+}
