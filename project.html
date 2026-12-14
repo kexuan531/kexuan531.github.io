@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Project details by Teo Ke Xuan.">
+  <title>Project Details | Teo Ke Xuan</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .project-detail-nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      justify-content: center;
+      padding: 18px 20px;
+      background: var(--paper);
+    }
+
+    .project-detail-nav-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 14px 30px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #fff;
+    }
+
+    .project-detail-nav a {
+      color: var(--navy);
+      font-size: 13px;
+    }
+
+    .project-back {
+      display: inline-block;
+      margin: 22px max(5vw, calc((100vw - 1120px) / 2));
+      color: var(--navy);
+      font-size: 13px;
+    }
+
+    .project-detail-layout {
+      width: min(1120px, 90%);
+      margin: 20px auto 90px;
+      display: grid;
+      grid-template-columns: minmax(260px, .85fr) minmax(0, 1.15fr);
+      gap: 48px;
+      align-items: start;
+    }
+
+    .project-detail-image {
+      display: block;
+      width: 100%;
+      max-height: 680px;
+      object-fit: contain;
+      border-radius: 10px;
+      background: #eee;
+    }
+
+    .project-detail-category {
+      color: #579b9b;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .22em;
+    }
+
+    .project-detail-content h1 {
+      margin: 12px 0 18px;
+      color: var(--navy);
+      font-family: var(--serif);
+      font-size: clamp(36px, 5vw, 58px);
+      line-height: 1.15;
+    }
+
+    .project-detail-description {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.9;
+    }
+
+    .project-detail-info {
+      margin-top: 28px;
+      border-top: 1px solid var(--line);
+    }
+
+    .project-detail-row {
+      display: grid;
+      grid-template-columns: 110px 1fr;
+      gap: 16px;
+      padding: 17px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .project-detail-label {
+      color: #579b9b;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .16em;
+    }
+
+    .project-detail-value {
+      color: var(--ink);
+      font-size: 13px;
+    }
+
+    .project-detail-footer {
+      margin-top: 50px;
+    }
+
+    @media (max-width: 700px) {
+      .project-detail-layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .project-detail-nav-inner {
+        gap: 16px;
+        padding: 12px 18px;
+      }
+
+      .project-detail-nav a {
+        font-size: 11px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- DETAIL PAGE NAVIGATION -->
+  <nav class="project-detail-nav" aria-label="Project navigation">
+    <div class="project-detail-nav-inner">
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#projects">Events</a>
+      <a href="index.html#education">Education</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </nav>
+
+  <a class="project-back" href="index.html#projects">
+    ← Back to Projects
+  </a>
+
+  <!-- PROJECT DETAILS -->
+  <main class="project-detail-layout">
+
+    <div>
+      <img
+        id="detail-image"
+        class="project-detail-image"
+        src="industry-talk.webp"
+        alt="Project preview"
+      >
+    </div>
+
+    <section class="project-detail-content">
+
+      <div class="project-detail-category" id="detail-category">
+        PROJECT
+      </div>
+
+      <h1 id="detail-title">Project Details</h1>
+
+      <p class="project-detail-description" id="detail-description"></p>
+
+      <div class="project-detail-info" id="detail-info"></div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer project-detail-footer">
+    <p>Designed and built by Teo Ke Xuan</p>
+    <a href="index.html#top">Back to top ↑</a>
+  </footer>
+
+  <!-- PROJECT INFORMATION -->
+  <script>
+    const projects = {
+
+      creative: {
+        category: 'INDUSTRIAL TALK',
+        title: 'Creative Thinking',
+        image: 'industry-talk.webp',
+
+        description:
+          'An industrial talk at UTM Skudai about metacognition, different types of thinking and problem-solving. The session introduced Polya’s problem-solving model and the importance of thinking about how we think.',
+
+        details: [
+          ['DATE', '3 November 2026'],
+          ['TIME', '10.00 AM – 6.00 PM'],
+          ['VENUE', 'N28 Faculty of Computing, UTM Skudai'],
+          ['SPEAKER', 'Dr. Zahari Othman']
+        ]
+      },
+
+      ortech: {
+        category: 'INDUSTRY VISIT',
+        title: 'Industry Visit – ORTECH',
+        image: 'industry-talk-ortech.webp',
+
+        description:
+          'This page records the ORTECH industry visit. Add your visit notes, observations and key learning points here.',
+
+        details: [
+          ['CATEGORY', 'Industry Visit'],
+          ['COMPANY', 'ORTECH']
+        ]
+      },
+
+      primevideo: {
+        category: 'CASE STUDY',
+        title: 'Case Study – Prime Video',
+        image: 'prime-video.jpg',
+
+        description:
+          'This case study explores Prime Video as a digital streaming platform. Add your case analysis, findings and learning outcomes here.',
+
+        details: [
+          ['CATEGORY', 'Case Study'],
+          ['PLATFORM', 'Prime Video']
+        ]
+      }
+
+    };
+
+    const id = new URLSearchParams(window.location.search).get('id');
+    const project = projects[id];
+
+    if (project) {
+
+      document.title = project.title + ' | Teo Ke Xuan';
+
+      document.getElementById('detail-category').textContent =
+        project.category;
+
+      document.getElementById('detail-title').textContent =
+        project.title;
+
+      document.getElementById('detail-description').textContent =
+        project.description;
+
+      const image = document.getElementById('detail-image');
+
+      image.src = project.image;
+      image.alt = project.title;
+
+      const info = document.getElementById('detail-info');
+
+      project.details.forEach(([label, value]) => {
+
+        const row = document.createElement('div');
+        row.className = 'project-detail-row';
+
+        const labelElement = document.createElement('div');
+        labelElement.className = 'project-detail-label';
+        labelElement.textContent = label;
+
+        const valueElement = document.createElement('div');
+        valueElement.className = 'project-detail-value';
+        valueElement.textContent = value;
+
+        row.append(labelElement, valueElement);
+
+        info.appendChild(row);
+
+      });
+
+    } else {
+
+      document.getElementById('detail-title').textContent =
+        'Project not found';
+
+      document.getElementById('detail-description').textContent =
+        'Please return to the Projects section and select a project.';
+
+      document.getElementById('detail-image').hidden = true;
+
+    }
+  </script>
+
+</body>
+</html>
